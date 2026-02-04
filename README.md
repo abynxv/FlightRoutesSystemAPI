@@ -238,19 +238,3 @@ Base URL: `http://127.0.0.1:8000/api/routes/`
 ```
 
 ---
-
-## Error Responses
-
-**400 Bad Request:**
-```json
-{
-  "field_name": ["Error message"]
-}
-```
-
-**404 Not Found:**
-```json
-{
-  "error": "Airport not found"
-}
-```
